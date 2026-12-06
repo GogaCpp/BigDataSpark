@@ -1,0 +1,9 @@
+# Local environment values and credentials
+.env
+.env.*
+!.env.example
+
+# Local data and generated files
+data/
+__pycache__/
+*.py[cod]
