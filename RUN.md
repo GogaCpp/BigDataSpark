@@ -41,7 +41,7 @@ docker compose exec spark /opt/spark/bin/spark-submit \
   /opt/spark/work-dir/jobs/reports_clickhouse.py
 ```
 
-## 4. Отчёты в MongoDB (бонус)
+## 4. Отчёты в MongoDB
 
 ```bash
 docker compose exec spark /opt/spark/bin/spark-submit \
