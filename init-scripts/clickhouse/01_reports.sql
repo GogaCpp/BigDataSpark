@@ -1,3 +1,5 @@
+USE bigdata;
+
 CREATE TABLE IF NOT EXISTS report_product_sales (
     product_key   Int64,
     product_name  String,

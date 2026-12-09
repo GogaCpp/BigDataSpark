@@ -23,7 +23,7 @@ docker compose up -d
 ## 2. Построить модель «звезда» (PostgreSQL)
 
 ```bash
-docker compose exec spark spark-submit \
+docker compose exec spark /opt/spark/bin/spark-submit \
   --conf spark.jars.ivy=/tmp/.ivy2 \
   --packages org.postgresql:postgresql:42.7.5 \
   /opt/spark/work-dir/jobs/build_star.py
@@ -35,7 +35,7 @@ docker compose exec spark spark-submit \
 ## 3. Отчёты в ClickHouse
 
 ```bash
-docker compose exec spark spark-submit \
+docker compose exec spark /opt/spark/bin/spark-submit \
   --conf spark.jars.ivy=/tmp/.ivy2 \
   --packages org.postgresql:postgresql:42.7.5,com.clickhouse:clickhouse-jdbc:0.6.5 \
   /opt/spark/work-dir/jobs/reports_clickhouse.py
@@ -44,7 +44,7 @@ docker compose exec spark spark-submit \
 ## 4. Отчёты в MongoDB (бонус)
 
 ```bash
-docker compose exec spark spark-submit \
+docker compose exec spark /opt/spark/bin/spark-submit \
   --conf spark.jars.ivy=/tmp/.ivy2 \
   --packages org.postgresql:postgresql:42.7.5,org.mongodb.spark:mongo-spark-connector_2.12:10.4.1 \
   /opt/spark/work-dir/jobs/reports_mongo.py
